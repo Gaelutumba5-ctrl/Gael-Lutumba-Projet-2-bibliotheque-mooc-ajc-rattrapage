@@ -1,0 +1,37 @@
+@import "variables";
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--navy-medium);
+    border-radius: 6px;
+    &:hover {
+        background: var(--turquoise);
+    }
+}
+
+.spinner-border {
+    border-color: var(--turquoise);
+    border-right-color: transparent;
+}
+
+.modal-content {
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+    background: var(--navy-dark);
+    color: white;
+    border-radius: 10px 10px 0 0;
+}
+
+.modal-footer {
+    border-top: 2px solid var(--bg-secondary);
+}

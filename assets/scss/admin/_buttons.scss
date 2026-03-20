@@ -1,0 +1,19 @@
+.btn {
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: $transition;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    &-primary {
+        background: linear-gradient(135deg, $primary 0%, $primary-dark 100%);
+    }
+    &-success {
+        background: linear-gradient(135deg, $success 0%, darken($success, 10%) 100%);
+    }
+    &-danger {
+        background: linear-gradient(135deg, $danger 0%, darken($danger, 10%) 100%);
+    }
+}

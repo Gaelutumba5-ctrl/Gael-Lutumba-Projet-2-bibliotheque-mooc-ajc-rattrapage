@@ -1,0 +1,98 @@
+@import "variables";
+section {
+    padding: 2rem 0;
+    margin: 2rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--navy-dark);
+    position: relative;
+    &::after {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 3px;
+        background: var(--turquoise);
+        margin: 1rem auto 0;
+        border-radius: 2px;
+    }
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-medium) 100%);
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem 3rem;
+    border-bottom: 4px solid var(--turquoise);
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at 20% 30%, rgba(0, 204, 163, 0.15) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.08) 0%, transparent 50%);
+        pointer-events: none;
+    }
+    h1 {
+        color: white;
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        position: relative;
+        z-index: 1;
+    }
+    p {
+        color: #cbd5e1;
+        font-size: 1.15rem;
+        max-width: 700px;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+    }
+    .highlight {
+        color: var(--turquoise);
+    }
+}
+
+.row.text-center.mb-5,
+.row.g-4,
+.row.justify-content-center {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1.5rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    padding: 0 1rem;
+}
+
+.col-md-4,
+.col-md-6,
+.col-lg-4,
+.col-md-3 {
+    flex: 0 0 calc(33.333% - 1rem);
+    width: calc(33.333% - 1rem);
+    max-width: calc(33.333% - 1rem);
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+@media (min-width: 769px) {
+    .col-md-4:nth-child(3n + 1) {
+        clear: left;
+    }
+}
+
+.badge {
+    background: var(--turquoise) !important;
+    color: white;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}

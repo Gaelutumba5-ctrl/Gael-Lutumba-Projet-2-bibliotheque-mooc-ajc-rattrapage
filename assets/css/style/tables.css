@@ -1,0 +1,68 @@
+:root {
+  --turquoise: #00CCA3;
+  --navy-dark: #5a6c7d;
+  --navy-medium: #6a7a8c;
+  --navy-light: #8a9aa8;
+  --bg-primary: #e2e8f0;
+  --bg-secondary: #cbd5e1;
+  --bg-card: #f1f5f9;
+  --bg-hover: #94a3b8;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: #94a3b8;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+}
+
+.table {
+  background: var(--bg-card);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.table thead {
+  background: var(--navy-dark);
+  color: white;
+}
+
+.table tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+.pagination .page-link {
+  color: var(--navy-dark);
+  border-color: var(--border-color);
+  transition: all 0.3s ease;
+  border-radius: 6px;
+  margin: 0 0.2rem;
+}
+.pagination .page-link:hover {
+  background: var(--turquoise);
+  border-color: var(--turquoise);
+  color: white;
+}
+
+.pagination .page-item.active .page-link {
+  background: var(--navy-dark);
+  border-color: var(--navy-dark);
+}
+
+.breadcrumb {
+  background: var(--bg-card);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.breadcrumb-item a {
+  color: var(--turquoise);
+}
+
+.breadcrumb-item.active {
+  color: var(--text-secondary);
+}
+
+/*# sourceMappingURL=tables.css.map */

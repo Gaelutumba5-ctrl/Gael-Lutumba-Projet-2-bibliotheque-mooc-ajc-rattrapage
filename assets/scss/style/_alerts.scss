@@ -1,0 +1,25 @@
+@import "variables";
+.alert {
+    border-radius: 8px;
+    border: 2px solid;
+    font-weight: 500;
+    padding: 1rem 1.5rem;
+}
+
+.alert-success {
+    background: rgba(0, 204, 163, 0.1);
+    border-color: var(--turquoise);
+    color: var(--navy-dark);
+}
+
+.alert-info {
+    background: rgba(90, 108, 125, 0.1);
+    border-color: var(--navy-dark);
+    color: var(--navy-dark);
+}
+
+.alert-warning {
+    background: rgba(255, 193, 7, 0.1);
+    border-color: #ffc107;
+    color: #856404;
+}

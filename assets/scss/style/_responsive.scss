@@ -1,0 +1,77 @@
+@import "variables";
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+@media (max-width: 1200px) {
+    .row.text-center.mb-5,
+    .row.g-4,
+    .row.justify-content-center {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .col-md-4,
+    .col-md-6,
+    .col-lg-4,
+    .col-md-3 {
+        flex: 0 0 calc(50% - 0.75rem);
+        width: calc(50% - 0.75rem);
+        max-width: calc(50% - 0.75rem);
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h2 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-md-4,
+    .col-md-6,
+    .col-lg-4,
+    .col-md-3 {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+    .row.text-center.mb-5,
+    .row.g-4,
+    .row.justify-content-center {
+        gap: 1rem;
+    }
+    body {
+        font-size: 0.95rem;
+    }
+    h1 {
+        font-size: 1.8rem;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+    .card-body {
+        padding: 1.2rem;
+    }
+    .btn {
+        padding: 0.7rem 1.2rem;
+        font-size: 0.95rem;
+    }
+    main.container form,
+    .auth-form {
+        padding: 2rem;
+        margin: 2rem 1rem;
+    }
+}

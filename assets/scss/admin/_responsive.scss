@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+    main {
+        margin-left: 0;
+        padding: 15px;
+    }
+    .border-bottom h1 {
+        font-size: 1.5rem;
+    }
+}

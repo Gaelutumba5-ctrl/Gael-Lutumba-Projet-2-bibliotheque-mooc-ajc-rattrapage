@@ -1,0 +1,21 @@
+{
+  "name": "projet_ajc-main",
+  "version": "1.0.0",
+  "description": "Le **Projet AJC - Centre MOOC-BIBLIOTHEQUE ** est une plateforme éducative développée en PHP utilisant l'architecture MVC (Modèle-Vue-Contrôleur). Ce site web permet aux utilisateurs d'accéder à des cours en ligne ouverts et massifs (MOOC), de consulter une bibliothèque numérique, et d'interagir avec du contenu éducatif. Il offre également des fonctionnalités d'administration pour gérer les utilisateurs, les cours et les ressources.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hayate75020/Projet-2-ajc-Gael-Rattrapage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hayate75020/Projet-2-ajc-Gael-Rattrapage/issues"
+  },
+  "homepage": "https://github.com/Hayate75020/Projet-2-ajc-Gael-Rattrapage#readme"
+}

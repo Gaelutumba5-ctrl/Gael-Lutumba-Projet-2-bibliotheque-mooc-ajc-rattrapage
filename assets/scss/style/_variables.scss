@@ -1,0 +1,41 @@
+$turquoise: #00CCA3;
+$navy-dark: #5a6c7d;
+$navy-medium: #6a7a8c;
+$navy-light: #8a9aa8;
+$bg-primary: #e2e8f0;
+$bg-secondary: #cbd5e1;
+$bg-card: #f1f5f9;
+$bg-hover: #94a3b8;
+$text-primary: #0f172a;
+$text-secondary: #475569;
+$text-muted: #64748b;
+$border-color: #94a3b8;
+$shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+@mixin transition($t: 0.3s, $e: ease) {
+    transition: all $t $e;
+}
+
+@mixin flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+:root {
+    --turquoise: #{$turquoise};
+    --navy-dark: #{$navy-dark};
+    --navy-medium: #{$navy-medium};
+    --navy-light: #{$navy-light};
+    --bg-primary: #{$bg-primary};
+    --bg-secondary: #{$bg-secondary};
+    --bg-card: #{$bg-card};
+    --bg-hover: #{$bg-hover};
+    --text-primary: #{$text-primary};
+    --text-secondary: #{$text-secondary};
+    --text-muted: #{$text-muted};
+    --border-color: #{$border-color};
+    --shadow-sm: #{$shadow-sm};
+    --shadow-md: #{$shadow-md};
+    --shadow-lg: #{$shadow-lg};
+}

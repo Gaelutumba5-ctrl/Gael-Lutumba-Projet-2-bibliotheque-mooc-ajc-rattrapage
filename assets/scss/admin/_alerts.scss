@@ -1,0 +1,15 @@
+.alert {
+    border-radius: $radius;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    &-success {
+        background-color: lighten($success, 40%);
+        border-left: 4px solid $success;
+    }
+    &-danger {
+        background-color: lighten($danger, 40%);
+        border-left: 4px solid $danger;
+    }
+}

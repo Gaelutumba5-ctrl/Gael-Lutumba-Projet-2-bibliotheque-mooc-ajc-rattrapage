@@ -1,0 +1,19 @@
+main {
+    margin-left: $sidebar-width;
+    padding: 20px 30px;
+    min-height: 100vh;
+}
+
+.border-bottom {
+    border-bottom: 2px solid $border-color;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    h1 {
+        font-size: 2rem;
+        font-weight: 600;
+    }
+    h2 {
+        font-size: 1.75rem;
+        font-weight: 600;
+    }
+}

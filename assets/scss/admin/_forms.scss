@@ -1,0 +1,10 @@
+.form-control,
+.form-select {
+    border-radius: 6px;
+    padding: 10px 15px;
+    transition: $transition;
+    &:focus {
+        border-color: $primary;
+        box-shadow: 0 0 0 0.25rem rgba($primary, 0.15);
+    }
+}
