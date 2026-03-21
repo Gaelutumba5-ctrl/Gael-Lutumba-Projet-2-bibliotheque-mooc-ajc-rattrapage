@@ -60,5 +60,6 @@ $categories = [
 </main>
 
 
-
+<script src="/Projet_AJC-main/assets/js/livres-carousel.js"></script>
+<script src="/Projet_AJC-main/assets/js/livres-search.js"></script>
 <?php include 'includes/footer.php'; ?>
