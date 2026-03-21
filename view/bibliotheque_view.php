@@ -5,10 +5,11 @@
             <div class="carousel-inner">
                 <?php
                 $images = [
-                    "https://blog.editions-verone.com/wp-content/uploads/2024/03/Les-ressources-en-ligne-pour-les-ecrivains-Sites-web-forums-et-communautes-pour-trouver-du-soutien-et-des-conseils-1536x861.jpg",
-                    "https://maisons-alfort.fr/wp-content/uploads/2020/06/base_1110x338_livres.jpg",
-                    "https://www.ssf-fr.org/wp-content/uploads/2020/03/951727.large--800x418.png",
-                    "https://img.freepik.com/photos-gratuite/nature-morte-livres-contre-technologie_23-2150062975.jpg",
+                     "/Projet_AJC-main/assets/images/carouselbiblio1.jpg",
+                     "/Projet_AJC-main/assets/images/carouselbiblio2.jpg",
+                    "/Projet_AJC-main/assets/images/carouselbiblio3.png",
+                     "/Projet_AJC-main/assets/images/carouselbiblio4.avif",
+
                 ];
         
         foreach ($images as $index => $url) {

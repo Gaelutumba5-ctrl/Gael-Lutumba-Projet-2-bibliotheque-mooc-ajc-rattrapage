@@ -5,10 +5,10 @@
             <div class="carousel-inner">
         <?php
         $images = [
-            "https://www.inha.fr//app/uploads/2023/06/doc-hors-format-760x570.jpg",
-            "https://media.istockphoto.com/id/467505749/fr/photo/livres-de-droit.jpg?s=612x612&w=0&k=20&c=lMhlIGNMY0BYJ38vz9xQtttarWiIlguxSBXg1-EIP58=",
-            "https://www.synomega.com/wp-content/uploads/2020/10/synomega-infogerance-informatique-ile-de-france-Teletravail-se%CC%81curite-informatique-partage-Documents-article.jpg",
-            "https://www.puceplume.fr/wp-content/uploads/2021/10/La-GED.png"
+            "/Projet_AJC-main/assets/images/carouseldoc1.jpg",
+             "/Projet_AJC-main/assets/images/carouseldoc2.jpg",
+             "/Projet_AJC-main/assets/images/carouseldoc3.jpg",
+            "/Projet_AJC-main/assets/images/carouseldoc4.png",
         ];
 
        foreach ($images as $index => $url) {

@@ -5,10 +5,9 @@
     <div class="carousel-inner">
         <?php
         $images = [
-            "https://ibp.info6tm.fr/api/v1/files/64c26f00e7e71824dc05811b/methodes/article_small/image.jpg",
-            "https://informatique-pour-entrepreneurs.fr/wp-content/uploads/2024/09/what-are-the-most-effective-digital-library-management-software.jpeg",
-            "https://media.meer.com/attachments/5e2d03168bf2aa032512a106e099e0c868cea082/store/fill/860/645/c83877e28d579dbecb43d67a41cba28e965d78035a85772ed922c748909c/La-constitution-dune-bibliotheque-numerique.jpg",
-            "https://actualitte.com/uploads/images/6912266783_5718002ae1_z-f62cdf78-cb2d-4284-a589-a397aa22a928.jpg",
+           "/Projet_AJC-main/assets/images/carousel1article.jpg",
+          "/Projet_AJC-main/assets/images/carousel3article.jpg",
+          "/Projet_AJC-main/assets/images/carousel4article.jpg",
         ];
 
         foreach ($images as $index => $url) {
