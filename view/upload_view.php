@@ -3,9 +3,28 @@
 <main class="container my-5">
 
     <section class="text-center mb-4">
-        <h1 class="text-center mb-3"> Bibliothèque numérique</h1>
+        <h1 class="text-center mb-3">Documents numérique</h1>
         <p class="text-center text-muted mb-0">Partagez et consultez des documents informatiques utiles.</p>
     </section>
+
+<?php
+$categories = [
+    ['label' => 'Bibliotheque', 'url' => 'index.php?page=bibliotheque'],
+    ['label' => 'Articles', 'url' => 'index.php?page=articles'],
+    ['label' => 'Documents', 'url' => 'index.php?page=doc'],
+    ['label' => 'Livres', 'url' => 'index.php?page=livres'],
+];
+?>
+
+<div class="row mt-4 justify-content-center">
+    <?php foreach ($categories as $cat): ?>
+        <div class="col-6 col-md-2 mb-2">
+            <a href="<?= htmlspecialchars($cat['url']) ?>" class="btn btn-outline-dark w-100">
+                <?= htmlspecialchars($cat['label']) ?>
+            </a>
+        </div>
+    <?php endforeach; ?>
+</div>
 
     <?php if (!empty($message)): ?>
         <div class="alert alert-<?= htmlspecialchars($type) ?> alert-dismissible fade show" role="alert">
